@@ -1,0 +1,11 @@
+# Ultralytics 🚀 AGPL-3.0 License - https://ultralytics.com/license
+
+
+
+tracker_type: bytetrack
+track_high_thresh: 0.35     
+track_low_thresh: 0.05      
+new_track_thresh: 0.25      
+track_buffer: 60            
+match_thresh: 0.7           
+fuse_score: True            

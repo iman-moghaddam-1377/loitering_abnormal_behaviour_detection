@@ -1,0 +1,19 @@
+# ===== Core Inference =====
+ultralytics>=8.4.65
+
+# ===== Video & Image Processing =====
+opencv-python>=4.13.0.92
+
+# ===== Numerical Computing =====
+numpy>=2.4.4
+
+# ===== Deep Learning Backend =====
+torch>=2.12.0
+torchvision>=0.27.0
+
+# ===== Polygon Geometry (Intrusion Detection) =====
+shapely>=2.1.2
+
+# ===== Utility Script Dependencies =====
+psutil>=7.2.2
+matplotlib>=3.10.9

@@ -1,0 +1,24 @@
+{
+  "zones": [
+    {
+      "zone_name": "zone_1",
+      "polygon": [
+        [300, 200],
+        [600, 200],
+        [600, 500],
+        [300, 500]
+      ],
+      "description": "Example Zone 1 — Please use `tools/zone_selector.py` to recalibrate based on your video."
+    },
+    {
+      "zone_name": "zone_2",
+      "polygon": [
+        [700, 200],
+        [1000, 200],
+        [1000, 500],
+        [700, 500]
+      ],
+      "description": "Example Zone 2 — Please use `tools/zone_selector.py` to recalibrate based on your video."
+    }
+  ]
+}

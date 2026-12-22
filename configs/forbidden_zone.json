@@ -1,0 +1,52 @@
+{
+  "zones": [
+    {
+      "zone_name": "zone_1",
+      "polygon": [
+        [
+          598,
+          480
+        ],
+        [
+          939,
+          588
+        ],
+        [
+          675,
+          831
+        ],
+        [
+          382,
+          664
+        ]
+      ],
+      "description": "Zone 'zone_1' — 4 vertices"
+    },
+    {
+      "zone_name": "zone_2",
+      "polygon": [
+        [
+          1292,
+          513
+        ],
+        [
+          1736,
+          590
+        ],
+        [
+          1750,
+          844
+        ],
+        [
+          1092,
+          772
+        ]
+      ],
+      "description": "Zone 'zone_2' — 4 vertices"
+    }
+  ],
+  "video_resolution": [
+    1920,
+    1080
+  ]
+}
