@@ -191,9 +191,9 @@ def build_parser() -> argparse.ArgumentParser:
                         help="Optional polygon JSON file")
     parser.add_argument("--zone-points", default=None,
                         help='Optional polygon: "x1,y1;x2,y2;x3,y3"')
-    parser.add_argument("--min-dwell", type=float, default=20.0,
+    parser.add_argument("--min-dwell", type=float, default=10.0,
                         help="Minimum continuous dwell time in seconds")
-    parser.add_argument("--window", type=float, default=20.0,
+    parser.add_argument("--window", type=float, default=10.0,
                         help="Trajectory analysis window in seconds")
     parser.add_argument("--max-speed", type=float, default=0.060,
                         help="Maximum mean speed, fraction of frame diagonal per second")
