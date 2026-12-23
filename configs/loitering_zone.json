@@ -1,0 +1,30 @@
+{
+  "zones": [
+    {
+      "zone_name": "zone_1",
+      "polygon": [
+        [
+          114,
+          84
+        ],
+        [
+          125,
+          152
+        ],
+        [
+          232,
+          129
+        ],
+        [
+          197,
+          80
+        ]
+      ],
+      "description": "Zone 'zone_1' — 4 vertices"
+    }
+  ],
+  "video_resolution": [
+    320,
+    240
+  ]
+}
