@@ -87,8 +87,26 @@ python scripts/fall_detection.py --source assets/fall.mp4
 
 ### 4. Restricted-Area Intrusion Detection
 
+Run the following command to start the restricted-area intrusion detection program:
+
 ```bash
 python scripts/intrusion_detection.py --source assets/intrusion.mp4
+```
+
+The program detects and tracks individuals and identifies instances where a person enters a predefined restricted area. The processed video and detection results are saved in the `outputs/` directory.
+
+**Optional: Selecting a Restricted Area**
+
+If you want to define or change the restricted area, use the following command:
+
+```bash
+python tools/zone_selector.py --source assets/intrusion.mp4 --output configs/intrusion_zone.json
+```
+
+Select the desired polygonal region in the video and press `s` to save it. Then, run the intrusion detection program using the saved configuration file:
+
+```bash
+python scripts/intrusion_detection.py --source assets/intrusion.mp4 --zone configs/intrusion_zone.json
 ```
 
 ## Output
