@@ -1,5 +1,5 @@
 """
-Loitering detection for crowd-abnormal-behavior-detection.
+Loitering detection.
 
 Pipeline:
     YOLO person detection -> ByteTrack IDs -> trajectory/dwell-time analysis
