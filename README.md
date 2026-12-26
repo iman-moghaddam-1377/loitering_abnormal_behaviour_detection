@@ -72,6 +72,7 @@ Then run the loitering detection program:
 ```bash
 python scripts/loitering_detection.py --source assets/loitering.mp4 --zone configs/loitering_zone.json
 ```
+Output demo:
 
 ![Loitering Detection](outputs/Demo/loitering_result_Abuse018_x264.gif)
 
@@ -80,12 +81,19 @@ python scripts/loitering_detection.py --source assets/loitering.mp4 --zone confi
 ```bash
 python scripts/running_detection.py --source assets/running.mp4
 ```
+Output demo:
+
+![Running Detection](outputs/Demo/running_result.gif)
+
 
 ### 3. Fall Detection
 
 ```bash
 python scripts/fall_detection.py --source assets/fall.mp4
 ```
+Output demo:
+
+![Fall Detection](outputs/Demo/fall_result_fall.gif)
 
 ### 4. Restricted-Area Intrusion Detection
 
@@ -110,6 +118,10 @@ Select the desired polygonal region in the video and press `s` to save it. Then,
 ```bash
 python scripts/intrusion_detection.py --source assets/intrusion.mp4 --zone configs/intrusion_zone.json
 ```
+
+Output demo:
+
+![Intrusion Detection](outputs/Demo/intrusion_result.gif)
 
 ## Output
 
