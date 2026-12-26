@@ -73,6 +73,8 @@ Then run the loitering detection program:
 python scripts/loitering_detection.py --source assets/loitering.mp4 --zone configs/loitering_zone.json
 ```
 
+![Loitering Detection](outputs/Demo/loitering_result_Abuse018_x264.gif)
+
 ### 2. Running Detection
 
 ```bash
